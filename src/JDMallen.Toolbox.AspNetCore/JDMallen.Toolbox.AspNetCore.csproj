@@ -38,8 +38,8 @@
 		<PackageReference Include="Microsoft.AspNetCore.Authentication.Twitter" Version="10.0.13"/>
 
 		<!-- Identity and cryptography -->
-		<PackageReference Include="Microsoft.AspNetCore.Cryptography.KeyDerivation" Version="10.0.13"/>
-		<PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.13"/>
+		<PackageReference Include="Microsoft.AspNetCore.Cryptography.KeyDerivation" Version="10.0.16"/>
+		<PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.16"/>
 		<PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="10.0.13"/>
 
 		<!-- OpenAPI -->
